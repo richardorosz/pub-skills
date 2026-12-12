@@ -9,7 +9,8 @@ Az itt felsorolt jogszabályok szövegét mindig az njt.hu-ról kell beszerezni
 | Rövidítés | Jogszabály | Témák | njt.hu |
 |---|---|---|---|
 | Szja tv. | 1995. évi CXVII. törvény a személyi jövedelemadóról | vállalkozói jövedelem szerinti adózás, átalányadó, költséghányad (általános, 80%, 90%), adómentes rész, bevételi határ, vállalkozói kivét, elszámolható költségek, bevételi nyilvántartás | https://njt.jog.gov.hu/jogszabaly/1995-117-00-00 |
-| Kata tv. | 2022. évi XIII. törvény a kisadózó vállalkozók tételes adójáról | KATA választhatósága, tételes adó, bevételi határ, 40%-os különadó, kifizetőtől származó bevétel, kizáró okok | https://njt.jog.gov.hu/jogszabaly/2022-13-00-00 |
+| Új Kata tv. | 2026. évi LXXVI. törvény a kisadózó egyéni vállalkozók tételes adójáról (kihirdetve: 2026.11.30., Magyar Közlöny 2026/183.) | az új KATA: választhatóság (4. §, kizáró okok, pl. 6820-as ingatlan-bérbeadás), főfoglalkozású / nem főfoglalkozású kisadózó (2. § 2. pont), tételes adó és különadó mértéke évenként (7. §), kiegészítő adó (8. §), visszatérési tilalom (15. §), átmenet a régi KATA-ból (16. §) | https://njt.jog.gov.hu/jogszabaly/2026-76-00-00 (indokolás: https://njt.jog.gov.hu/jogszabaly/2026-76-K0-00) |
+| Régi Kata tv. | 2022. évi XIII. törvény a kisadózó vállalkozók tételes adójáról | a meglévő (2022-es szabályú) kisadózók: választhatóság, 50 ezer Ft-os tételes adó, bevételi határ, 40%-os különadó, kifizetőtől származó bevétel. Csak átmeneti kérdésekhez: az Új Kata tv. 16. §-a szerint a régi kisadózók 2029.01.01-jével kerülnek át az új törvény alá | https://njt.jog.gov.hu/jogszabaly/2022-13-00-00 |
 | Tbj. | 2019. évi CXXII. törvény a társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások fedezetéről | biztosítási kötelezettség, tb-járulék, minimális járulékalap, főállás / mellékállás, kiegészítő tevékenység (nyugdíjas), ellátások alapja | https://njt.jog.gov.hu/jogszabaly/2019-122-00-00 |
 | Szocho tv. | 2018. évi LII. törvény a szociális hozzájárulási adóról | szocho mértéke, adóalap, minimális adóalap, mentességek | https://njt.jog.gov.hu/jogszabaly/2018-52-00-00 |
 | Htv. | 1990. évi C. törvény a helyi adókról | helyi iparűzési adó, egyszerűsített adóalap-megállapítás, KATA-sok tételes iparűzési adója, adómérték felső határa | https://njt.jog.gov.hu/jogszabaly/1990-100-00-00 |
@@ -22,7 +23,7 @@ Az itt felsorolt jogszabályok szövegét mindig az njt.hu-ról kell beszerezni
 | Rövidítés | Jogszabály | Témák | njt.hu |
 |---|---|---|---|
 | Tbj. vhr. | 355/2019. (XII. 23.) Korm. rendelet a Tbj. végrehajtásáról | járulékalap részletszabályai, bejelentés | https://njt.jog.gov.hu/jogszabaly/2019-355-20-22 |
-| Minimálbér-rendelet | az adott évre szóló kormányrendelet a kötelező legkisebb munkabér (minimálbér) és a garantált bérminimum megállapításáról | minimálbér, garantált bérminimum (ebből számolódik a minimális járulék- és szochoalap, valamint az átalányadó adómentes része) | évente új rendelet: keresd az njt.hu-n „kötelező legkisebb munkabér <év>" kulcsszavakkal |
+| Minimálbér-rendelet | az adott évre szóló kormányrendelet a kötelező legkisebb munkabér (minimálbér) és a garantált bérminimum megállapításáról | minimálbér, garantált bérminimum (ebből számolódik a minimális járulék- és szochoalap, valamint az átalányadó adómentes része) | évente új rendelet: keresd az njt.hu-n „kötelező legkisebb munkabér <év>" kulcsszavakkal. 2026-ra: 426/2025. (XII. 23.) Korm. rendelet, https://njt.jog.gov.hu/jogszabaly/2025-426-20-22 |
 | Kereskedelmi r. | 210/2009. (IX. 29.) Korm. rendelet a kereskedelmi tevékenységek végzésének feltételeiről | a kiskereskedelem fogalma (90%-os átalányadó-költséghányad) | https://njt.jog.gov.hu/jogszabaly/2009-210-20-22 |
 | Számla-rendelet | 23/2014. (VI. 30.) NGM rendelet a számla és a nyugta adóigazgatási azonosításáról, valamint az elektronikus formában megőrzött számlák adóhatóság által történő ellenőrzéséről | számla- és nyugtaadás, online számla | keresd az njt.hu-n a rendelet számával |
 
@@ -52,6 +53,20 @@ mert a változás bekerül az alaptörvények egységes szövegébe.
 
 | Módosító jogszabály | Hatálybalépés | Érintett témák (ellenőrizendő a szövegből) | njt.hu |
 |---|---|---|---|
-| 2026. évi LXXX. törvény egyes adózási tárgyú és más kapcsolódó törvények módosításáról | 2027.01.01. (egyes részei később) | KATA átalakítása (tételes adó, nem főfoglalkozásúak, kifizetőtől származó bevétel), az átalányadó költséghányadának 2027-re tervezett emelése nem lép hatályba, áfa és adóeljárás | https://njt.jog.gov.hu/jogszabaly/2026-80-00-00 |
+| 2026. évi LXXVI. törvény a kisadózó egyéni vállalkozók tételes adójáról (Új Kata tv.) | 2026.12.01., a fő részei 2027.01.01., a 29. § b) és d) pontja 2028.01.01., az átmeneti szabályok egy része 2029.01.01. (14. §) | az új KATA szinte teljes egészében 2027-től alkalmazandó; a 7. § évenként eltérő tételes adót ír elő, ezért mindig a kérdéses évre vonatkozó pontot idézd | https://njt.jog.gov.hu/jogszabaly/2026-76-00-00 |
+| 2026. évi LXXX. törvény egyes adózási tárgyú és más kapcsolódó törvények módosításáról | 2027.01.01. (egyes részei később) | a KATA-t érintő kapcsolódó módosítások (az új KATA szabályai a 2026. évi LXXVI. törvényben vannak), az átalányadó költséghányadának 2027-re tervezett emelése nem lép hatályba, áfa és adóeljárás | https://njt.jog.gov.hu/jogszabaly/2026-80-00-00 |
 
-Utolsó felülvizsgálat: 2026.12.05.
+## Bejelentett, még ki nem hirdetett változások
+
+Ezek még nem jogszabályok, ezért számolni belőlük csak jelölten szabad. Ha a kérdés az érintett
+időszakra vonatkozik: először keresd meg az njt.hu-n a kihirdetett jogszabályt. Ha megjelent,
+abból dolgozz, és a sort töröld innen (a jogszabályt pedig vedd fel a fenti táblázatba).
+Ha még nem jelent meg, a számolásban az itt szereplő értéket használhatod, de a válaszban
+egyértelműen jelezd, hogy **bejelentett, még ki nem hirdetett** értékről van szó, a forrással együtt,
+és hogy a kihirdetett rendelet eltérhet tőle.
+
+| Változás | Várható hatály | Bejelentett érték | Forrás | Mit kell keresni az njt.hu-n |
+|---|---|---|---|---|
+| 2027. évi minimálbér és garantált bérminimum (VKF-megállapodás, aláírva 2026.11.26.) | 2027.01.01. | minimálbér havi bruttó 347 000 Ft (+7,5%), garantált bérminimum havi bruttó 396 000 Ft (+6,1%) | https://kormany.hu/hirek/alairtak-a-jovo-evi-kotelezo-legkisebb-berekrol-szolo-megallapodast | „kötelező legkisebb munkabér 2027" – a 2027-re szóló Korm. rendelet (várhatóan 2026 decemberének végén jelenik meg a Magyar Közlönyben; a 2026-os rendeletet 2025.12.23-án hirdették ki) |
+
+Utolsó felülvizsgálat: 2026.12.12.

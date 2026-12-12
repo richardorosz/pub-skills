@@ -30,10 +30,14 @@ ezek évente változnak.
 - vállalkozói kivét
 - elszámolható költségek, értékcsökkenés, kedvezmények (pl. veszteségelhatárolás)
 
-## KATA (Kata tv., és ha jövőre vonatkozik, a módosító törvény)
+## KATA (2027-től az Új Kata tv., 2026. évi LXXVI. törvény; a régi Kata tv. csak a meglévő kisadózók átmenetéhez)
 
-- ki választhatja (fő- / mellékfoglalkozás, tevékenység, vevőkör)
-- havi tételes adó összege, és mi számít a fizetési kötelezettség alóli mentes hónapnak
+- főfoglalkozású vagy nem főfoglalkozású kisadózó-e (2. § 2. pont), mert ettől függ a tételes adó
+- a tételes adó havi összege a kérdéses évre (7. §, évenként eltérő)
+- kiegészítő adó (8. §), ha van
+- kizáró okok (4. §), visszatérési tilalom (15. §), régi kisadózók átmenete (16. §)
+- mi számít a fizetési kötelezettség alóli mentes hónapnak
 - éves bevételi határ, és a határ feletti rész különadója
-- kifizetőtől származó bevétel szabályai, a 40%-os különadó esetei
+- kifizetőtől származó bevétel szabályai és a hozzájuk kapcsolódó különadó (a régi
+  törvény 40%-os különadója az újban eltérhet: ellenőrizd a szövegből)
 - a kisadózó ellátási alapja (táppénz, nyugdíj)

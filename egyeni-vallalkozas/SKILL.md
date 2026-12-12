@@ -20,6 +20,9 @@ adózási formákat, és a választ **kizárólag hatályos jogszabályszövegre
    időszakra (pl. jövő évre) vonatkozik, nézd meg a `references/jogszabalyok.md`
    „Kihirdetett, még hatályba nem lépett módosítások" részét, és a lépéseket a
    „Jövőbeli szabályok ellenőrzése" pontban követve ellenőrizd a változást.
+   Ha a jövő évi szabály még nincs kihirdetve (pl. a minimálbér-rendelet), a jegyzék
+   „Bejelentett, még ki nem hirdetett változások" része mondja meg, mit használhatsz
+   és hogyan kell jelölni. Ez az egyetlen kivétel az 1. pont alól.
 4. **Számolás kóddal.** Az adó- és járulékszámítást Pythonban végezd (ha van shell),
    ne fejben. A paramétereket (mértékek, minimálbér, határok) a lekért szövegből vedd,
    és a kódban jelöld a forrásukat.
@@ -77,7 +80,7 @@ tartalmazza a teljes kérdéslistát és azt, melyik kérdés melyik szabályhoz
 
 A `references/jogszabalyok.md` „Témák" oszlopa alapján válaszd ki, mit kell lekérni.
 Egy teljes összehasonlításhoz jellemzően: Szja tv. (átalányadó, vállalkozói szja),
-Kata tv., Tbj., Szocho tv., Htv., Áfa tv. (alanyi mentesség), és a minimálbér-rendelet.
+Új Kata tv. (2026. évi LXXVI., 2027-től; régi KATA-snál az átmenethez a régi Kata tv. is), Tbj., Szocho tv., Htv., Áfa tv. (alanyi mentesség), és a minimálbér-rendelet.
 A `references/parameterek.md` felsorolja, mely paramétereket kell kinyerni a számoláshoz.
 
 ### 2/a. Szakmakód és költséghányad
